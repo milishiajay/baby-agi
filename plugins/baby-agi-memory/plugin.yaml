@@ -1,0 +1,10 @@
+name: baby-agi-memory
+version: 0.1.0
+description: "Baby AGI Memory Layer — real-time memory capture, reflection buffer, calibration, activation scoring, and cross-session retrieval for Hermes Agent"
+author: Baby AGI
+kind: standalone
+provides_hooks:
+  - on_session_start
+  - post_llm_call
+  - post_api_request
+  - on_session_end
